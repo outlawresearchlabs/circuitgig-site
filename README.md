@@ -10,6 +10,6 @@ npx wrangler pages dev .
 
 ## Deployment
 
-Cloudflare Pages builds from the repository root with no build command and `/` as the output directory.
+Pushes to `main` deploy the repository root to the `circuitgig-site` Cloudflare Pages project through GitHub Actions. The repository requires `CLOUDFLARE_API_TOKEN` and `CLOUDFLARE_ACCOUNT_ID` Actions secrets.
 
 Production domain: <https://circuitgig.com/>
