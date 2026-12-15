@@ -4,175 +4,67 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#070b13">
-  <meta name="description" content="CircuitGig is a delivery-action roguelite set in a hostile neon city. Drive the route, secure the cargo, fight through the surge, and build the next run.">
+  <meta name="description" content="CircuitGig is a vehicle-action roguelite about taking hostile jobs, building a weaponized courier van, and surviving the city that follows you home.">
+  <link rel="canonical" href="https://circuitgig.com/">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="CircuitGig — Deliver the Signal. Survive the Surge.">
-  <meta property="og:description" content="Drive. Deliver. Fight. Upgrade. A delivery-action roguelite from Neon Outlaw Studio.">
-  <meta property="og:image" content="https://circuitgig.com/assets/delivery-run.png">
+  <meta property="og:title" content="CircuitGig — Deliveries Get Hostile">
+  <meta property="og:description" content="Choose the route. Build the van. Survive the warehouse. A vehicle-action roguelite from Neon Outlaw Studio.">
+  <meta property="og:image" content="https://circuitgig.com/assets/current/job-under-fire.png">
   <meta property="og:url" content="https://circuitgig.com/">
   <meta name="twitter:card" content="summary_large_image">
-  <title>CircuitGig — Deliver the Signal. Survive the Surge.</title>
+  <title>CircuitGig — Deliveries Get Hostile</title>
   <link rel="icon" href="/assets/favicon.png" type="image/png">
-  <link rel="preload" href="/assets/delivery-run.png" as="image">
+  <link rel="preload" href="/assets/current/job-under-fire.png" as="image">
   <link rel="stylesheet" href="/styles.css">
 </head>
 <body>
   <a class="skip-link" href="#main">Skip to the game</a>
-
   <header class="site-header" data-header>
-    <a class="brand" href="#top" aria-label="CircuitGig home">
-      <img src="/assets/circuitgig-logo.png" alt="CircuitGig">
-    </a>
-    <nav aria-label="Primary navigation">
-      <a href="#game">The game</a>
-      <a href="#systems">Systems</a>
-      <a href="#soundtrack">Soundtrack</a>
-      <a href="#status">Development</a>
-    </nav>
-    <a class="header-cta" href="https://youtube.com/@NeonOutlawStudio" target="_blank" rel="noopener">Follow development</a>
+    <a class="brand" href="#top" aria-label="CircuitGig home"><img src="/assets/circuitgig-logo.png" alt="CircuitGig"></a>
+    <nav aria-label="Primary navigation"><a href="#game">The run</a><a href="#gameplay">Gameplay</a><a href="#systems">Systems</a><a href="#gallery">Gallery</a></nav>
+    <a class="header-cta" href="mailto:hello@neonoutlawstudio.com?subject=CircuitGig%20playtest">Join the playtest</a>
   </header>
-
   <main id="main">
     <section class="hero" id="top" aria-labelledby="hero-title">
-      <div class="hero-bg" aria-hidden="true"></div>
+      <video class="hero-video" autoplay muted loop playsinline poster="/assets/current/job-under-fire.png" aria-hidden="true"><source src="/assets/current/neon-road-combat.mp4" type="video/mp4"></video>
       <div class="scanlines" aria-hidden="true"></div>
       <div class="hero-content">
-        <p class="eyebrow"><span></span> In development · PC</p>
+        <p class="eyebrow"><span></span> Current build · PC · controller-forward</p>
         <img class="hero-logo" src="/assets/circuitgig-logo.png" alt="CircuitGig">
-        <h1 id="hero-title">Deliver the signal.<br><em>Survive the surge.</em></h1>
-        <p class="hero-copy">A delivery-action roguelite where every route turns into a fight. Thread a hostile city, secure illicit cargo, leave the car, and hold the street long enough to get paid.</p>
-        <div class="hero-actions">
-          <a class="button button-primary" href="#trailer"><span>Watch gameplay</span><b aria-hidden="true">▶</b></a>
-          <a class="button button-secondary" href="mailto:hello@neonoutlawstudio.com?subject=CircuitGig%20playtest">Get playtest updates</a>
-        </div>
-        <dl class="hero-facts" aria-label="Game summary">
-          <div><dt>Format</dt><dd>Run-based action</dd></div>
-          <div><dt>Perspective</dt><dd>Top-down</dd></div>
-          <div><dt>Input</dt><dd>Controller-forward</dd></div>
-        </dl>
+        <h1 id="hero-title">Deliveries<br><em>get hostile.</em></h1>
+        <p class="hero-copy">Take a job at speed, turn your courier van into a weapon, and survive the warehouse waiting at the end of the route.</p>
+        <div class="hero-actions"><a class="button button-primary" href="#gameplay"><span>Watch current gameplay</span><b aria-hidden="true">▶</b></a><a class="button button-secondary" href="mailto:hello@neonoutlawstudio.com?subject=CircuitGig%20playtest">Get playtest updates</a></div>
+        <dl class="hero-facts" aria-label="Game summary"><div><dt>Drive</dt><dd>Choose under pressure</dd></div><div><dt>Build</dt><dd>Stack run upgrades</dd></div><div><dt>Fight</dt><dd>Survive the drop</dd></div></dl>
       </div>
-      <p class="scroll-cue" aria-hidden="true">Scroll to breach <span></span></p>
+      <p class="scroll-cue" aria-hidden="true">Enter the district <span></span></p>
     </section>
-
     <section class="manifest" id="game" aria-labelledby="manifest-title">
       <div class="section-number" aria-hidden="true">01</div>
-      <div class="section-heading">
-        <p class="kicker">The shift</p>
-        <h2 id="manifest-title">One job.<br>Four phases.</h2>
-      </div>
-      <div class="manifest-copy">
-        <p class="lead">The city gives you a destination. It does not give you a safe way there.</p>
-        <p>Read the manifest, commit to a route, and push through traffic before the timer closes. Park inside the delivery bay, take the cargo on foot, and survive the response. Every completed stop raises the pressure.</p>
-      </div>
-      <ol class="loop" aria-label="CircuitGig core loop">
-        <li><span>01</span><strong>Drive</strong><small>Choose a route. Protect the clock.</small></li>
-        <li><span>02</span><strong>Deliver</strong><small>Hit the bay. Secure the cargo.</small></li>
-        <li><span>03</span><strong>Fight</strong><small>Clear the wave. Break the enforcer.</small></li>
-        <li><span>04</span><strong>Upgrade</strong><small>Build an advantage. Run it again.</small></li>
-      </ol>
+      <div class="section-heading"><p class="kicker">One run. Four pressure tests.</p><h2 id="manifest-title">The route changes the risk.</h2></div>
+      <div class="manifest-copy"><p class="lead">The city offers a shortcut. It never offers a safe one.</p><p>Accept jobs while the road is moving. Fight off pirate interceptors, choose the upgrade that keeps the build alive, then leave the van and clear the warehouse. Every decision follows you into the next phase.</p></div>
+      <ol class="loop" aria-label="CircuitGig core loop"><li><span>01</span><strong>Commit</strong><small>Read the offer. Choose the route.</small></li><li><span>02</span><strong>Outrun</strong><small>Break pursuit. Protect the build.</small></li><li><span>03</span><strong>Upgrade</strong><small>Mount the advantage you need now.</small></li><li><span>04</span><strong>Survive</strong><small>Clear the warehouse. Face the enforcer.</small></li></ol>
     </section>
-
-    <section class="media-section" id="trailer" aria-labelledby="trailer-title">
-      <div class="media-copy">
-        <p class="kicker">Gameplay + original soundtrack</p>
-        <h2 id="trailer-title">See a shift in motion.</h2>
-        <p>Driving, delivery pressure, street combat, upgrades, and the sound of CircuitGig in ninety seconds.</p>
-      </div>
-      <div class="video-shell">
-        <div class="video-status"><span>LIVE FEED</span><small>CG_PREVIEW_001</small></div>
-        <iframe src="https://www.youtube-nocookie.com/embed/qJClqMUDn_g?rel=0" title="CircuitGig Devlog 01 — complete courier run development review" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+    <section class="media-section" id="gameplay" aria-labelledby="gameplay-title">
+      <div class="media-copy"><div><p class="kicker">Captured from the current build</p><h2 id="gameplay-title">See the run change shape.</h2></div><p>Three short, direct looks at road combat, pursuit pressure, and an upgrade paying off in motion.</p></div>
+      <div class="clip-grid">
+        <article class="clip-card clip-card-main"><video controls playsinline preload="metadata" poster="/assets/current/job-under-fire.png"><source src="/assets/current/neon-road-combat.mp4" type="video/mp4"></video><div><span>01 / ROAD COMBAT</span><h3>Take the city at speed.</h3></div></article>
+        <article class="clip-card"><video controls playsinline preload="none" poster="/assets/current/pirate-interceptor-combat.png"><source src="/assets/current/upgraded-pursuit.mp4" type="video/mp4"></video><div><span>02 / PURSUIT</span><h3>The city hits back.</h3></div></article>
+        <article class="clip-card"><video controls playsinline preload="none" poster="/assets/current/level-two-upgrade.png"><source src="/assets/current/build-choice-and-payoff.mp4" type="video/mp4"></video><div><span>03 / BUILD</span><h3>Choose. Resume. Prove it.</h3></div></article>
       </div>
     </section>
-
     <section class="systems" id="systems" aria-labelledby="systems-title">
       <div class="section-number" aria-hidden="true">02</div>
-      <div class="section-heading">
-        <p class="kicker">Built for the next run</p>
-        <h2 id="systems-title">Pressure creates the build.</h2>
-      </div>
-
-      <article class="feature feature-wide">
-        <div class="feature-image">
-          <img src="/assets/delivery-run.png" alt="A CircuitGig courier car aligned in a delivery bay while the manifest offers a new job">
-        </div>
-        <div class="feature-copy">
-          <p class="feature-index">A / ROUTE</p>
-          <h3>Commit or keep moving.</h3>
-          <p>Jobs arrive while the city is still moving. Accept the risk, reach the pickup, and decide whether the payout is worth the distance and exposure.</p>
-        </div>
-      </article>
-
-      <div class="feature-grid">
-        <article class="feature">
-          <div class="feature-image"><img src="/assets/boss-fight.png" alt="The courier fights the District Enforcer boss in a city intersection"></div>
-          <div class="feature-copy">
-            <p class="feature-index">B / COMBAT</p>
-            <h3>Leave the car. Hold the street.</h3>
-            <p>Combat shifts the rhythm without dropping the pressure. Dash, reposition, and cut through escalating waves before the district boss closes the route.</p>
-          </div>
-        </article>
-        <article class="feature">
-          <div class="feature-image"><img src="/assets/upgrade-screen.png" alt="CircuitGig upgrade screen offering courier damage, cycling, armor, and credits"></div>
-          <div class="feature-copy">
-            <p class="feature-index">C / BUILD</p>
-            <h3>Turn survival into momentum.</h3>
-            <p>Choose the advantage that changes the next stop: damage, firing speed, armor, service credits, and specialized vehicle or courier upgrades.</p>
-          </div>
-        </article>
-      </div>
-
-      <article class="feature feature-wide feature-reverse">
-        <div class="feature-image"><img src="/assets/courier-fleet.png" alt="CircuitGig fleet screen pairing an electrical vehicle with an electrical courier"></div>
-        <div class="feature-copy">
-          <p class="feature-index">D / FLEET</p>
-          <h3>Build your courier pair.</h3>
-          <p>Vehicles and couriers carry their own identity into the run. Pair ballistic and electrical loadouts, then tune the fleet around the way you take the city apart.</p>
-        </div>
-      </article>
+      <div class="section-heading"><p class="kicker">Built for replay</p><h2 id="systems-title">Pressure creates the build.</h2></div>
+      <article class="feature feature-wide"><div class="feature-image"><img src="/assets/current/city-fork-decision.png" alt="A courier approaching a city fork while choosing the next job route"></div><div class="feature-copy"><p class="feature-index">A / ROUTE</p><h3>Decide before the road decides for you.</h3><p>Jobs arrive in motion. Distance, reward, traffic, and pursuit all change the cost of saying yes.</p></div></article>
+      <div class="feature-grid"><article class="feature"><div class="feature-image"><img src="/assets/current/pirate-interceptor-combat.png" alt="The courier van fighting a pirate interceptor on a neon road"></div><div class="feature-copy"><p class="feature-index">B / VEHICLE COMBAT</p><h3>Build while you drive.</h3><p>Autocannons, rear sentries, side pods, and vehicle upgrades turn every route into a different answer.</p></div></article><article class="feature"><div class="feature-image"><img src="/assets/current/combat-lane.png" alt="The courier fighting through a warehouse combat lane"></div><div class="feature-copy"><p class="feature-index">C / WAREHOUSE</p><h3>The van is only phase one.</h3><p>Leave the road, use cargo as cover, control the angles, and survive the enforcer at the end of the job.</p></div></article></div>
     </section>
-
-    <section class="soundtrack" id="soundtrack" aria-labelledby="soundtrack-title">
-      <div class="soundtrack-art" aria-hidden="true">
-        <span class="wave wave-a"></span><span class="wave wave-b"></span><span class="wave wave-c"></span>
-        <div class="disc"><i></i></div>
-      </div>
-      <div class="soundtrack-copy">
-        <p class="kicker">Original game soundtrack</p>
-        <h2 id="soundtrack-title">Distorted circuits.<br>Live-wire momentum.</h2>
-        <p>Punk urgency, dark synth pressure, and metal weight built around the pace of the run. The soundtrack follows the same arc as the game: ignition, escalation, overload.</p>
-        <a class="text-link" href="https://youtu.be/56Osr01zHaE" target="_blank" rel="noopener">Hear it in the gameplay preview <span>↗</span></a>
-      </div>
+    <section class="gallery" id="gallery" aria-labelledby="gallery-title">
+      <div class="gallery-heading"><p class="kicker">Current-build gallery</p><h2 id="gallery-title">Neon roads. Bad options.</h2></div>
+      <div class="gallery-grid"><figure><img src="/assets/current/neon-city-start.png" alt="CircuitGig courier entering the neon city" loading="lazy"><figcaption>Enter the district</figcaption></figure><figure><img src="/assets/current/job-under-fire.png" alt="A job offer appearing during a hostile delivery run" loading="lazy"><figcaption>Jobs arrive in motion</figcaption></figure><figure><img src="/assets/current/level-two-upgrade.png" alt="A vehicle upgrade choice with three weapon options" loading="lazy"><figcaption>Choose the next advantage</figcaption></figure><figure><img src="/assets/current/combat-lane.png" alt="Courier combat in a curved neon city lane" loading="lazy"><figcaption>Clear a lane</figcaption></figure></div>
     </section>
-
-    <section class="development" id="status" aria-labelledby="status-title">
-      <div class="section-number" aria-hidden="true">03</div>
-      <div class="status-card">
-        <div>
-          <p class="kicker">Transmission status</p>
-          <h2 id="status-title">CircuitGig is being built in public.</h2>
-          <p>Follow the weekly work: new systems, balance passes, boss fights, music, and the parts that still need to change. The game is in active development for PC.</p>
-        </div>
-        <div class="status-actions">
-          <a class="button button-primary" href="https://youtube.com/@NeonOutlawStudio" target="_blank" rel="noopener">Follow on YouTube</a>
-          <a class="button button-secondary" href="mailto:hello@neonoutlawstudio.com?subject=CircuitGig%20playtest">Join the playtest list</a>
-        </div>
-      </div>
-    </section>
+    <section class="development" id="status" aria-labelledby="status-title"><div class="section-number" aria-hidden="true">03</div><div class="status-card"><div><p class="kicker">Transmission status</p><h2 id="status-title">The current build is playable.</h2><p>CircuitGig is in active PC development with full controller input, route decisions, vehicle upgrades, warehouse combat, and boss escalation working in the current build.</p></div><div class="status-actions"><a class="button button-primary" href="mailto:hello@neonoutlawstudio.com?subject=CircuitGig%20playtest">Join the playtest list</a><a class="button button-secondary" href="https://youtube.com/@NeonOutlawStudio" target="_blank" rel="noopener">Follow development</a></div></div></section>
   </main>
-
-  <footer>
-    <div class="footer-brand">
-      <img src="/assets/neon-outlaw-mark.png" alt="Neon Outlaw Studio">
-      <div><strong>Neon Outlaw Studio</strong><span>Built in the glow.</span></div>
-    </div>
-    <div class="footer-links">
-      <a href="https://neonoutlawstudio.com/">Studio</a>
-      <a href="https://youtube.com/@NeonOutlawStudio" target="_blank" rel="noopener">YouTube</a>
-      <a href="mailto:hello@neonoutlawstudio.com">Contact</a>
-    </div>
-    <p class="copyright">© <span data-year></span> Neon Outlaw Studio. CircuitGig™</p>
-  </footer>
-
+  <footer><div class="footer-brand"><img src="/assets/neon-outlaw-mark.png" alt="Neon Outlaw Studio"><div><strong>Neon Outlaw Studio</strong><span>Built in the glow.</span></div></div><div class="footer-links"><a href="https://neonoutlawstudio.com/">Studio</a><a href="https://youtube.com/@NeonOutlawStudio" target="_blank" rel="noopener">YouTube</a><a href="mailto:hello@neonoutlawstudio.com">Contact</a></div><p class="copyright">© <span data-year></span> Neon Outlaw Studio. CircuitGig™</p></footer>
   <script src="/script.js"></script>
 </body>
 </html>

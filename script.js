@@ -7,7 +7,7 @@ const updateHeader = () => header.classList.toggle('scrolled', window.scrollY > 
 updateHeader();
 window.addEventListener('scroll', updateHeader, { passive: true });
 
-const observed = document.querySelectorAll('.section-heading, .manifest-copy, .loop, .media-copy, .video-shell, .feature, .soundtrack-copy, .soundtrack-art, .status-card');
+const observed = document.querySelectorAll('.section-heading, .manifest-copy, .loop, .media-copy, .clip-card, .feature, .gallery-heading, .gallery figure, .status-card');
 observed.forEach((element) => element.classList.add('reveal'));
 
 if ('IntersectionObserver' in window) {
